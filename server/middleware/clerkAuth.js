@@ -5,6 +5,10 @@ import { requireAuth } from '@clerk/express'
  * to keep compatibility with all our existing routes.
  */
 export default function clerkAuth(req, res, next) {
+  if (req.method === 'OPTIONS') {
+    return next()
+  }
+
   // 1. Run the official middleware
   requireAuth()(req, res, (err) => {
     if (err) {
