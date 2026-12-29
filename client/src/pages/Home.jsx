@@ -266,10 +266,10 @@ export default function Home() {
         
         <div style={{ display: 'flex', flexDirection: 'column', gap: 6, alignItems: 'center', textAlign: 'center' }}>
           <p style={{ fontSize: 12, color: '#555' }}>
-            For help, contact: <strong style={{ color: '#888' }}>Jitesh</strong> | Phone: <strong style={{ color: '#888' }}>+91 8295059893</strong>
+            For help, contact: <strong style={{ color: '#888' }}>Lakshay</strong> | Phone: <strong style={{ color: '#888' }}>+91 9501703875</strong>
           </p>
           <p style={{ fontSize: 12, color: '#555' }}>
-            For queries, email: <a href="mailto:jiteshyadav3104@gmail.com" style={{ color: '#888', textDecoration: 'none' }}>jiteshyadav3104@gmail.com</a>
+            For queries, email: <a href="mailto:hashluke004@gmail.com" style={{ color: '#888', textDecoration: 'none' }}>hashluke004@gmail.com</a>
           </p>
         </div>
 
